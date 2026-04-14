@@ -1,0 +1,11 @@
+Customer Retention & Churn Analysis
+
+Insights:
+- A portion of customers are churned based on low sales
+- Certain categories show higher churn
+- Retention varies across different segments
+
+Recommendations:
+- Improve engagement for low-value customers
+- Focus on high-churn categories
+- Provide targeted offers to retain customers
